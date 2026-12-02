@@ -1,0 +1,16 @@
+# Never commit large binaries or VM disks (but keep isos/README.md)
+isos/*
+vms/
+*.iso
+*.ova
+*.vmdk
+*.vdi
+*.bz2
+*.zip
+
+# Keep the download instructions
+!isos/README.md
+
+# Personal notes may contain credentials - keep them local by default
+journal/*.md
+!journal/TEMPLATE.md
