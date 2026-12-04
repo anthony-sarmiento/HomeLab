@@ -5,6 +5,17 @@ VirtualBox. You attack deliberately vulnerable machines from Kali. An OPNsense
 firewall segments the network, and Wazuh (a SIEM) watches what happens. An optional
 Windows Server domain controller adds Active Directory practice.
 
+Config-driven PowerShell scripts build and manage the VMs; ordered guides walk the
+OS installs and a set of exercises; a journal template turns lab work into resume
+evidence. The VMs themselves aren't tracked in git — you download the installers
+yourself (see [isos/README.md](isos/README.md)) and the scripts build everything
+locally.
+
+```powershell
+git clone https://github.com/anthony-sarmiento/HomeLab.git
+cd HomeLab
+```
+
 ## Architecture
 
 ```
@@ -114,3 +125,7 @@ whether you can give up those features. It's your call; the lab works either way
 ## Turning this into resume material
 
 See [docs/06-resume.md](docs/06-resume.md).
+
+## License
+
+Released under the [MIT License](LICENSE) — free to use, copy, and adapt.
